@@ -34,6 +34,27 @@ Deze map lost dat op. Het is een **gedeeld geheugen** in GitHub. Elke Claude lee
 6. **(Optioneel) Melding in Discord bij elke push.** Discord: kanaal → Integraties → Webhook maken → URL kopiëren. GitHub: repo → Settings → Webhooks → plak de URL met `/github` erachter, content type `application/json`. Deel die URL nergens anders.
 7. **(Optioneel) De skill.** Zet `skills/team-sync/SKILL.md` als skill in je Claude-account, dan doet je Claude de sync ook als je het vergeet te vragen.
 
+## Liever begeleid? Plak deze prompt in Claude
+
+Open een nieuwe chat in de Claude-app, plak dit en vul de stukjes tussen [haken] in. Claude neemt je dan stap voor stap mee.
+
+```
+Help me stap voor stap een Claude-teamgeheugen op te zetten voor mijn projectgroep. Gebruik het sjabloon en de uitleg op https://github.com/OlleTerp/claude-teamgeheugen-sjabloon (lees README.md en WERKWIJZE.md).
+
+Over mij: ik heet [naam]. Mijn groep: [namen]. Ik ben [degene die de repo aanmaakt / een teamgenoot die wordt uitgenodigd]. Ik werk op [Windows / Mac].
+
+Zo wil ik dat je helpt:
+1. Check eerst of ik een GitHub-account, GitHub Desktop en de Claude-app heb. Vraag één ding tegelijk.
+2. Geef daarna steeds één stap. Noem de knoppen zoals ze op mijn scherm staan.
+3. Wacht na elke stap tot ik "klaar" zeg of een screenshot stuur. Check of het goed ging en ga dan pas verder.
+4. Ben ik niet degene die de repo aanmaakt? Sla dan het maken van de kopie en het uitnodigen over.
+5. Wachtwoorden en codes vul ik zelf in; vraag daar niet naar.
+6. Is de map gekoppeld aan deze chat? Lees dan CLAUDE.md, vul samen met mij onze namen, kleuren en FigJam-link in, en doe de eerste sync.
+7. Sluit af met maximaal 5 regels over hoe ik er elke dag mee werk.
+```
+
+Tip: kun je een stap niet vinden, stuur Claude dan een screenshot van je scherm.
+
 ## Tips
 1. **Spreek in de eerste les samen af** dat jullie dit gebruiken, en waarvoor: wat in de repo komt en wat op het bord of in de groepschat.
 2. **Begin en eindig elke werksessie** met "sync" en "sync en push". Het kost een minuut en dan is iedereen bij.
