@@ -34,24 +34,13 @@ Deze map lost dat op. Het is een **gedeeld geheugen** in GitHub. Elke Claude lee
 6. **(Optioneel) Melding in Discord bij elke push.** Discord: kanaal → Integraties → Webhook maken → URL kopiëren. GitHub: repo → Settings → Webhooks → plak de URL met `/github` erachter, content type `application/json`. Deel die URL nergens anders.
 7. **(Optioneel) De skill.** Zet `skills/team-sync/SKILL.md` als skill in je Claude-account, dan doet je Claude de sync ook als je het vergeet te vragen.
 
-## Wat werkte bij ons, en wat niet
-Eerlijk, zodat jullie het beter kunnen doen.
-
-**Werkte:**
-- Het werk van iedereen stond op één plek, ook prototypes met uitleg. Je kon altijd terugzien wie wat deed (handig voor Portflow).
-- Besluiten met datum, reden en naam: geen discussie meer over "wat hadden we ook alweer afgesproken?".
-- Elke Claude begon met dezelfde kennis van het project.
-
-**Werkte niet:**
-- De eerste drie dagen was iedereen enthousiast, daarna werd het veel minder gebruikt.
-- De meeste inbox-berichten bleven op "open" staan. Vragen aan elkaar bleven liggen.
-- Statusbestanden werden weinig bijgewerkt.
-- Na een week werd het FigJam-bord onze hoofdplek, en de repo vooral een archief.
-
-**Tips:**
-- Spreek **eerst samen** af waar je overlegt (bord, Discord, repo). Zet niet zelf een systeem neer en hoop dat de rest meedoet.
-- Houd het klein: begin met alleen `besluiten.md` en `status/`. Voeg de inbox pas toe als jullie hem echt gebruiken.
-- Spreek af: op een inbox-bericht reageer je binnen 2 dagen.
+## Tips
+1. **Spreek in de eerste les samen af** dat jullie dit gebruiken, en waarvoor: wat in de repo komt en wat op het bord of in de groepschat.
+2. **Begin en eindig elke werksessie** met "sync" en "sync en push". Het kost een minuut en dan is iedereen bij.
+3. **Leg elk besluit meteen vast,** met de reden erbij. Voor je ontwerpproces is het waarom het belangrijkste.
+4. **Reageer binnen 2 dagen** op een inbox-bericht en zet het daarna op "klaar".
+5. **Begin klein:** eerst alleen `besluiten.md` en `status/`, de inbox als jullie eraan gewend zijn.
+6. **Gebruik het in Portflow:** link naar `besluiten.md` of je eigen commits als bewijs van je ontwerpproces en je eigen aandeel.
 
 ## Regels
 - **Nooit** wachtwoorden, tokens, API-sleutels of privégegevens (van jezelf of je opdrachtgever) in de repo.
